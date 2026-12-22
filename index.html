@@ -422,7 +422,8 @@ h1,h2,h3,p,li,figcaption,summary{overflow-wrap:break-word}
 .prices.one{grid-template-columns:minmax(0,480px);justify-content:center}.prices.one h3{font-size:clamp(24px,2.3vw,30px)}
 .cr .chips span{font-size:16px}.grow{transform-box:fill-box;transform-origin:50% 100%}
 @media(max-width:700px){.hero .top{gap:8px}.hero .top .logo{flex:none;padding-right:12px}.hero .top .nm{font-size:15px;white-space:nowrap}.toplink{font-size:14px}.kmap{max-width:320px}.brg-ph{max-width:270px;padding-bottom:0}.hw .fl b{font-size:16.5px}.devs .d3{max-width:150px}}
-</style></head><body>
+</style><style>.brg-g{grid-template-columns:1fr}.brg-t{max-width:760px;margin:0 auto;width:100%}</style>
+</head><body>
 <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
 <symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
 <symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
@@ -482,7 +483,6 @@ h1,h2,h3,p,li,figcaption,summary{overflow-wrap:break-word}
 </div></section>
 
 <div class="brg" id="platform"><div class="wrap brg-g">
-  <figure class="brg-ph"><img class="brg-img" src="media/timur.webp" alt="Тимур, автор Alterna Turkish, на набережной с пальмами" width="720" height="960" loading="lazy"></figure>
   <div class="brg-t">
     <h2 class="h2"><span id="mine">80 минут</span> вложены. <b>Не дай им испариться</b></h2>
     <ul class="brg-pts">
@@ -649,7 +649,6 @@ function weekInit(){
   $$('.vis img.main').forEach(function(m){G.fromTo(m,{y:34,rotation:-4},{y:-14,rotation:3,ease:'none',scrollTrigger:{trigger:m,start:'top bottom',end:'bottom top',scrub:1}});});
   $$('.vis .circ').forEach(function(c){G.fromTo(c,{scale:.72},{scale:1.02,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom 30%',scrub:1}});});
   G.from('.brg-pts li',{x:50,opacity:0,duration:.55,ease:'power3.out',stagger:.16,scrollTrigger:{trigger:'.brg-pts',start:'top 86%',once:true}});
-  G.from('.brg-img',{y:60,ease:'none',scrollTrigger:{trigger:'.brg-img',start:'top bottom',end:'top 45%',scrub:1}});
   G.from('.hsum .st',{scale:.4,duration:.6,ease:'back.out(1.9)',stagger:.22,scrollTrigger:{trigger:'.hsum',start:'top 86%',once:true}});
   /* год гаснет по неделям */
   G.fromTo('#cal i',{'--o':0},{'--o':1,duration:.2,stagger:.06,ease:'none',scrollTrigger:{trigger:'#cal',start:'top 88%',end:'bottom 50%',scrub:.5}});
